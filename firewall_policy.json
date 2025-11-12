@@ -1,0 +1,16 @@
+[
+  {
+    "subnet": "10.0.1.0/24",
+    "ingress": [
+      {"port": 22, "protocol": "tcp", "action": "deny"},
+      {"port": 8080, "protocol": "tcp", "action": "allow"}
+    ]
+  },
+  {
+    "subnet": "172.16.1.0/24",
+    "ingress": [
+      {"port": 22, "protocol": "tcp", "action": "deny"},
+      {"port": 8080, "protocol": "tcp", "action": "allow"}
+    ]
+  }
+]
